@@ -51,7 +51,7 @@ A final progress report must be submitted. The report should include sprint summ
 
 # Self and Team Evaluation 
 
-Students must complete a self-evaluation and evaluate their team members using [this](TBD) form. This is a mandatory requirement, and the team’s grade will be placed on hold until all members have submitted their evaluations.
+Students must complete a self-evaluation and evaluate their team members using [this](https://forms.cloud.microsoft/r/GhwPTJsjkR) form. This is a mandatory requirement, and the team’s grade will be placed on hold until all members have submitted their evaluations.
 
 # Rubric
 
